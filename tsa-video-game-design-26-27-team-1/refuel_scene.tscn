@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://dwnbjgsvw35y3"]
+
+[ext_resource type="Script" uid="uid://b8bg37tgqc6s6" path="res://refuel_scene.gd" id="1_35jev"]
+[ext_resource type="FontFile" uid="uid://xr675diisfdr" path="res://ChronosGalaxia-4nw06.otf" id="2_2ptag"]
+
+[node name="RefuelScene" type="Node2D" unique_id=2113053843]
+script = ExtResource("1_35jev")
+
+[node name="PlanetName" type="RichTextLabel" parent="." unique_id=466792869]
+offset_left = 398.0
+offset_right = 741.0
+offset_bottom = 40.0
+size_flags_vertical = 0
+theme_override_font_sizes/normal_font_size = 30
+text = "Proxima Centauri D"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyFood" type="Button" parent="." unique_id=727962789]
+custom_minimum_size = Vector2(250, 50)
+offset_left = 115.0
+offset_top = 167.0
+offset_right = 365.0
+offset_bottom = 217.0
+theme_override_fonts/font = ExtResource("2_2ptag")
+theme_override_font_sizes/font_size = 30
+text = "1) Food"
+
+[node name="BuyFuel" type="Button" parent="." unique_id=1152648475]
+custom_minimum_size = Vector2(250, 50)
+offset_left = 113.0
+offset_top = 217.0
+offset_right = 363.0
+offset_bottom = 267.0
+theme_override_font_sizes/font_size = 30
+text = "2) Fuel"
+
+[node name="BuyWater" type="Button" parent="." unique_id=794151255]
+custom_minimum_size = Vector2(250, 50)
+offset_left = 114.0
+offset_top = 269.0
+offset_right = 364.0
+offset_bottom = 319.0
+theme_override_font_sizes/font_size = 30
+text = "3) Water"
+
+[node name="BuyShipThrusters" type="Button" parent="." unique_id=1724930509]
+custom_minimum_size = Vector2(250, 50)
+offset_left = 114.0
+offset_top = 320.0
+offset_right = 366.0
+offset_bottom = 370.0
+theme_override_font_sizes/font_size = 30
+text = "4) Ship Thrusters"
+
+[node name="BuyShipWings" type="Button" parent="." unique_id=1837561806]
+custom_minimum_size = Vector2(250, 50)
+offset_left = 112.0
+offset_top = 370.0
+offset_right = 362.0
+offset_bottom = 420.0
+theme_override_font_sizes/font_size = 30
+text = "5) Ship Wings"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=487794211]
+z_index = -3
+offset_left = 1.0
+offset_top = 2.0
+offset_right = 1151.0
+offset_bottom = 650.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Prices" type="TextEdit" parent="." unique_id=691011488]
+offset_left = 617.0
+offset_top = 171.0
+offset_right = 1117.0
+offset_bottom = 429.0
+theme_override_font_sizes/font_size = 30
+text = "10 currencies per kg
+12 currencies per gal
+5 currencies per liter
+25 currencies per pair of thruster
+25 currencies per pair of wings"
+
+[node name="TotalMoneyRemaining" type="TextEdit" parent="." unique_id=1711183594]
+offset_left = 77.0
+offset_top = 448.0
+offset_right = 555.0
+offset_bottom = 503.0
+theme_override_font_sizes/font_size = 30
+text = "You have x currencies remaning"
