@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://dwnbjgsvw35y3"]
 
 [ext_resource type="Script" uid="uid://b8bg37tgqc6s6" path="res://refuel_scene.gd" id="1_35jev"]
-[ext_resource type="FontFile" uid="uid://xr675diisfdr" path="res://ChronosGalaxia-4nw06.otf" id="2_2ptag"]
 
 [node name="RefuelScene" type="Node2D" unique_id=2113053843]
 script = ExtResource("1_35jev")
@@ -22,7 +21,6 @@ offset_left = 115.0
 offset_top = 167.0
 offset_right = 365.0
 offset_bottom = 217.0
-theme_override_fonts/font = ExtResource("2_2ptag")
 theme_override_font_sizes/font_size = 30
 text = "1) Food"
 
