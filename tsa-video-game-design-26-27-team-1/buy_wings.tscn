@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://bgle7kekmwbeo"]
+
+[ext_resource type="Script" uid="uid://dve82jwxfskaw" path="res://buy_wings.gd" id="1_1d3rc"]
+
+[node name="BuyWings" type="Node2D" unique_id=1234773483]
+script = ExtResource("1_1d3rc")
+
+[node name="ShopWingsBG" type="ColorRect" parent="." unique_id=1745757877]
+z_index = -6
+offset_left = 1.0
+offset_top = 2.0
+offset_right = 1151.0
+offset_bottom = 650.0
+color = Color(0, 0, 0, 1)
+
+[node name="WingsShopName" type="RichTextLabel" parent="." unique_id=1330496199]
+offset_left = 398.0
+offset_right = 741.0
+offset_bottom = 40.0
+size_flags_vertical = 0
+theme_override_font_sizes/normal_font_size = 30
+text = "Shop Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyWing" type="Button" parent="." unique_id=319777892]
+z_index = 3
+custom_minimum_size = Vector2(250, 50)
+offset_left = 115.0
+offset_top = 167.0
+offset_right = 365.0
+offset_bottom = 217.0
+theme_override_font_sizes/font_size = 30
+text = "Buy"
+
+[node name="BackButton" type="Button" parent="." unique_id=1530194026]
+offset_left = 117.0
+offset_top = 59.0
+offset_right = 305.0
+offset_bottom = 117.0
+theme_override_font_sizes/font_size = 30
+text = "Back"
+
+[node name="TotalMoneyRemaining" type="TextEdit" parent="." unique_id=2051052018]
+offset_left = 128.0
+offset_top = 370.0
+offset_right = 606.0
+offset_bottom = 425.0
+theme_override_font_sizes/font_size = 30
+text = "You have x currencies remaning"
+
+[node name="SellWing" type="Button" parent="." unique_id=1061904886]
+z_index = 3
+custom_minimum_size = Vector2(250, 50)
+offset_left = 115.0
+offset_top = 225.0
+offset_right = 365.0
+offset_bottom = 275.0
+theme_override_font_sizes/font_size = 30
+text = "Sell"
+
+[node name="QuantityBuyWingInput" type="LineEdit" parent="." unique_id=864923414]
+offset_left = 401.0
+offset_top = 162.0
+offset_right = 1064.0
+offset_bottom = 226.0
+theme_override_font_sizes/font_size = 30
+placeholder_text = "Enter number of wing pairs you want to buy"
+
+[node name="QuantitySellWingInput" type="LineEdit" parent="." unique_id=2138412263]
+offset_left = 398.0
+offset_top = 225.0
+offset_right = 1067.0
+offset_bottom = 289.0
+theme_override_font_sizes/font_size = 30
+placeholder_text = "Enter number of wing pairs you want to sell"
+
+[node name="PricePerWingPair" type="Label" parent="." unique_id=1687312655]
+offset_left = 445.0
+offset_top = 509.0
+offset_right = 742.0
+offset_bottom = 566.0
+theme_override_font_sizes/font_size = 30
+text = "25 currencies per pair"
+
+[node name="BuyTotalPrice" type="Label" parent="." unique_id=1130343159]
+offset_left = 673.0
+offset_top = 372.0
+offset_right = 1017.0
+offset_bottom = 429.0
+theme_override_font_sizes/font_size = 30
+
+[node name="SellTotalPrice" type="Label" parent="." unique_id=686416846]
+offset_left = 673.0
+offset_top = 463.0
+offset_right = 1017.0
+offset_bottom = 520.0
+theme_override_font_sizes/font_size = 30
+
+[connection signal="pressed" from="BuyWing" to="." method="_on_buy_wing_pressed"]
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="SellWing" to="." method="_on_sell_wing_pressed"]

@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://cfl0v3n2sj3w3"]
+
+[ext_resource type="Script" uid="uid://be7pkdt3uhqm6" path="res://buy_fuel.gd" id="1_6ehm3"]
+
+[node name="BuyFuel" type="Node2D" unique_id=446252803]
+script = ExtResource("1_6ehm3")
+
+[node name="ShopFuelBG" type="ColorRect" parent="." unique_id=965915609]
+z_index = -6
+offset_left = 1.0
+offset_top = 2.0
+offset_right = 1151.0
+offset_bottom = 650.0
+color = Color(0, 0, 0, 1)
+
+[node name="FuelShopName" type="RichTextLabel" parent="." unique_id=2073417955]
+offset_left = 398.0
+offset_right = 741.0
+offset_bottom = 40.0
+size_flags_vertical = 0
+theme_override_font_sizes/normal_font_size = 30
+text = "Shop Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyFuel" type="Button" parent="." unique_id=749356914]
+z_index = 3
+custom_minimum_size = Vector2(250, 50)
+offset_left = 115.0
+offset_top = 167.0
+offset_right = 365.0
+offset_bottom = 217.0
+theme_override_font_sizes/font_size = 30
+text = "Buy"
+
+[node name="BackButton" type="Button" parent="." unique_id=606757917]
+offset_left = 117.0
+offset_top = 59.0
+offset_right = 305.0
+offset_bottom = 117.0
+theme_override_font_sizes/font_size = 30
+text = "Back"
+
+[node name="TotalMoneyRemaining" type="TextEdit" parent="." unique_id=1011599379]
+offset_left = 128.0
+offset_top = 370.0
+offset_right = 606.0
+offset_bottom = 425.0
+theme_override_font_sizes/font_size = 30
+text = "You have x currencies remaning"
+
+[node name="SellFuel" type="Button" parent="." unique_id=2006830754]
+z_index = 3
+custom_minimum_size = Vector2(250, 50)
+offset_left = 115.0
+offset_top = 225.0
+offset_right = 365.0
+offset_bottom = 275.0
+theme_override_font_sizes/font_size = 30
+text = "Sell"
+
+[node name="QuantityBuyFuelInput" type="LineEdit" parent="." unique_id=1366161983]
+offset_left = 401.0
+offset_top = 162.0
+offset_right = 1041.0
+offset_bottom = 226.0
+theme_override_font_sizes/font_size = 30
+placeholder_text = "Enter number of gallons you want to buy"
+
+[node name="QuantitySellFuelInput" type="LineEdit" parent="." unique_id=86496728]
+offset_left = 398.0
+offset_top = 225.0
+offset_right = 1038.0
+offset_bottom = 289.0
+theme_override_font_sizes/font_size = 30
+placeholder_text = "Enter number of gallons you want to sell"
+
+[node name="BuyTotalPrice" type="Label" parent="." unique_id=590177497]
+offset_left = 673.0
+offset_top = 372.0
+offset_right = 1017.0
+offset_bottom = 429.0
+theme_override_font_sizes/font_size = 30
+
+[node name="SellTotalPrice" type="Label" parent="." unique_id=520682389]
+offset_left = 673.0
+offset_top = 463.0
+offset_right = 1017.0
+offset_bottom = 520.0
+theme_override_font_sizes/font_size = 30
+
+[node name="PricePerGal" type="Label" parent="." unique_id=948233948]
+offset_left = 445.0
+offset_top = 509.0
+offset_right = 742.0
+offset_bottom = 566.0
+theme_override_font_sizes/font_size = 30
+text = "12 currencies per gal"
+
+[connection signal="pressed" from="BuyFuel" to="." method="_on_buy_fuel_pressed"]
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="SellFuel" to="." method="_on_sell_fuel_pressed"]

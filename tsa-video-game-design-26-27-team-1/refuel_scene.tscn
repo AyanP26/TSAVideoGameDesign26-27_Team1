@@ -5,6 +5,16 @@
 [node name="RefuelScene" type="Node2D" unique_id=2113053843]
 script = ExtResource("1_35jev")
 
+[node name="RefuelBG" type="ColorRect" parent="." unique_id=487794211]
+z_index = -3
+offset_left = 1.0
+offset_top = 2.0
+offset_right = 1151.0
+offset_bottom = 650.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
 [node name="PlanetName" type="RichTextLabel" parent="." unique_id=466792869]
 offset_left = 398.0
 offset_right = 741.0
@@ -60,15 +70,6 @@ offset_bottom = 420.0
 theme_override_font_sizes/font_size = 30
 text = "5) Ship Wings"
 
-[node name="RefuelBG" type="ColorRect" parent="." unique_id=487794211]
-z_index = -3
-offset_left = 1.0
-offset_top = 2.0
-offset_right = 1151.0
-offset_bottom = 650.0
-color = Color(0, 0, 0, 1)
-metadata/_edit_use_anchors_ = true
-
 [node name="Prices" type="TextEdit" parent="." unique_id=691011488]
 offset_left = 617.0
 offset_top = 171.0
@@ -81,10 +82,16 @@ text = "10 currencies per kg
 25 currencies per pair of thruster
 25 currencies per pair of wings"
 
-[node name="TotalMoneyRemaining" type="TextEdit" parent="." unique_id=1711183594]
+[node name="TotalMoneyRemaining" type="Label" parent="." unique_id=1100662763]
 offset_left = 77.0
 offset_top = 448.0
 offset_right = 555.0
 offset_bottom = 503.0
 theme_override_font_sizes/font_size = 30
 text = "You have x currencies remaning"
+
+[connection signal="pressed" from="BuyFood" to="." method="_on_buy_food_pressed"]
+[connection signal="pressed" from="BuyFuel" to="." method="_on_buy_fuel_pressed"]
+[connection signal="pressed" from="BuyWater" to="." method="_on_buy_water_pressed"]
+[connection signal="pressed" from="BuyShipThrusters" to="." method="_on_buy_ship_thrusters_pressed"]
+[connection signal="pressed" from="BuyShipWings" to="." method="_on_buy_ship_wings_pressed"]

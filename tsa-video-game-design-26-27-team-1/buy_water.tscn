@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://37rc3i4kx7a0"]
+
+[ext_resource type="Script" uid="uid://kmvawo7j50a2" path="res://buy_water.gd" id="1_ta3h5"]
+
+[node name="BuyWater" type="Node2D" unique_id=1185574469]
+script = ExtResource("1_ta3h5")
+
+[node name="ShopWaterBG" type="ColorRect" parent="." unique_id=2017062075]
+z_index = -6
+offset_left = 1.0
+offset_top = 2.0
+offset_right = 1151.0
+offset_bottom = 650.0
+color = Color(0, 0, 0, 1)
+
+[node name="WaterShopName" type="RichTextLabel" parent="." unique_id=1835297641]
+offset_left = 398.0
+offset_right = 741.0
+offset_bottom = 40.0
+size_flags_vertical = 0
+theme_override_font_sizes/normal_font_size = 30
+text = "Shop Name"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyWater" type="Button" parent="." unique_id=604679044]
+z_index = 3
+custom_minimum_size = Vector2(250, 50)
+offset_left = 115.0
+offset_top = 167.0
+offset_right = 365.0
+offset_bottom = 217.0
+theme_override_font_sizes/font_size = 30
+text = "Buy"
+
+[node name="BackButton" type="Button" parent="." unique_id=1907802012]
+offset_left = 117.0
+offset_top = 59.0
+offset_right = 305.0
+offset_bottom = 117.0
+theme_override_font_sizes/font_size = 30
+text = "Back"
+
+[node name="TotalMoneyRemaining" type="TextEdit" parent="." unique_id=734654108]
+offset_left = 128.0
+offset_top = 370.0
+offset_right = 606.0
+offset_bottom = 425.0
+theme_override_font_sizes/font_size = 30
+text = "You have x currencies remaning"
+
+[node name="SellWater" type="Button" parent="." unique_id=1375860046]
+z_index = 3
+custom_minimum_size = Vector2(250, 50)
+offset_left = 115.0
+offset_top = 225.0
+offset_right = 365.0
+offset_bottom = 275.0
+theme_override_font_sizes/font_size = 30
+text = "Sell"
+
+[node name="QuantityBuyWaterInput" type="LineEdit" parent="." unique_id=870718511]
+offset_left = 401.0
+offset_top = 162.0
+offset_right = 1041.0
+offset_bottom = 226.0
+theme_override_font_sizes/font_size = 30
+placeholder_text = "Enter number of liters you want to buy"
+
+[node name="QuantitySellWaterInput" type="LineEdit" parent="." unique_id=1042957146]
+offset_left = 398.0
+offset_top = 225.0
+offset_right = 1038.0
+offset_bottom = 289.0
+theme_override_font_sizes/font_size = 30
+placeholder_text = "Enter number of liters you want to sell"
+
+[node name="PricePerLiter" type="Label" parent="." unique_id=435030402]
+offset_left = 445.0
+offset_top = 509.0
+offset_right = 742.0
+offset_bottom = 566.0
+theme_override_font_sizes/font_size = 30
+text = "5 currencies per liter"
+
+[node name="BuyTotalPrice" type="Label" parent="." unique_id=2081644340]
+offset_left = 673.0
+offset_top = 372.0
+offset_right = 1017.0
+offset_bottom = 429.0
+theme_override_font_sizes/font_size = 30
+
+[node name="SellTotalPrice" type="Label" parent="." unique_id=754976539]
+offset_left = 673.0
+offset_top = 463.0
+offset_right = 1017.0
+offset_bottom = 520.0
+theme_override_font_sizes/font_size = 30
+
+[connection signal="pressed" from="BuyWater" to="." method="_on_buy_water_pressed"]
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="SellWater" to="." method="_on_sell_water_pressed"]
